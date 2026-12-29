@@ -1,0 +1,338 @@
+[
+ {
+  "faq_index": 0,
+  "question_ar": "ما هي شروط صحة الزواج؟",
+  "question_fr": "Quelles sont les conditions pour qu'un mariage soit valable ?",
+  "expected_code": "CSP",
+  "expected_article": "3"
+ },
+ {
+  "faq_index": 1,
+  "question_ar": "ما هو السن الأدنى للزواج؟",
+  "question_fr": "À partir de quel âge peut-on se marier ?",
+  "expected_code": "CSP",
+  "expected_article": "5"
+ },
+ {
+  "faq_index": 2,
+  "question_ar": "هل يجوز الزواج بالوكالة؟",
+  "question_fr": "Peut-on se marier par procuration ?",
+  "expected_code": "CSP",
+  "expected_article": "9"
+ },
+ {
+  "faq_index": 4,
+  "question_ar": "ماذا يحدث إذا لم يدفع الزوج الصداق؟",
+  "question_fr": "Que se passe-t-il si le mari n'a pas payé la dot ?",
+  "expected_code": "CSP",
+  "expected_article": "13"
+ },
+ {
+  "faq_index": 5,
+  "question_ar": "ما هي موانع الزواج؟",
+  "question_fr": "Quels sont les empêchements au mariage ?",
+  "expected_code": "CSP",
+  "expected_article": "14"
+ },
+ {
+  "faq_index": 8,
+  "question_ar": "متى يكون الزواج باطلا؟",
+  "question_fr": "Quand un mariage est-il frappé de nullité ?",
+  "expected_code": "CSP",
+  "expected_article": "21"
+ },
+ {
+  "faq_index": 9,
+  "question_ar": "ما هي واجبات الزوجين تجاه بعضهما؟",
+  "question_fr": "Quels sont les devoirs des époux l'un envers l'autre ?",
+  "expected_code": "CSP",
+  "expected_article": "23"
+ },
+ {
+  "faq_index": 12,
+  "question_ar": "هل يمكن الطلاق دون المرور بالمحكمة؟",
+  "question_fr": "Peut-on divorcer sans passer par le tribunal ?",
+  "expected_code": "CSP",
+  "expected_article": "30"
+ },
+ {
+  "faq_index": 15,
+  "question_ar": "ما هي عدة المطلقة؟",
+  "question_fr": "Qu'est-ce que le délai de viduité ?",
+  "expected_code": "CSP",
+  "expected_article": "34"
+ },
+ {
+  "faq_index": 18,
+  "question_ar": "من يدفع نفقة الأبناء إذا كان الأب معسرا؟",
+  "question_fr": "Qui paie la pension des enfants si le père est sans ressources ?",
+  "expected_code": "CSP",
+  "expected_article": "47"
+ },
+ {
+  "faq_index": 20,
+  "question_ar": "ما هي الحضانة؟",
+  "question_fr": "Qu'est-ce que la garde de l'enfant ?",
+  "expected_code": "CSP",
+  "expected_article": "54"
+ },
+ {
+  "faq_index": 25,
+  "question_ar": "ما هي الأنصبة المحددة في الميراث؟",
+  "question_fr": "Quelles sont les parts fixes (quotes-parts) en matière de succession ?",
+  "expected_code": "CSP",
+  "expected_article": "92"
+ },
+ {
+  "faq_index": 30,
+  "question_ar": "من يمكنه إبرام عقد؟",
+  "question_fr": "Qui peut conclure un contrat ?",
+  "expected_code": "COC",
+  "expected_article": "3"
+ },
+ {
+  "faq_index": 31,
+  "question_ar": "من هو عديم الأهلية تماما للتعاقد؟",
+  "question_fr": "Qui est absolument incapable de contracter ?",
+  "expected_code": "COC",
+  "expected_article": "5"
+ },
+ {
+  "faq_index": 33,
+  "question_ar": "ما هو سن الرشد في قانون الالتزامات والعقود؟",
+  "question_fr": "À quel âge est-on majeur en droit des obligations ?",
+  "expected_code": "COC",
+  "expected_article": "7"
+ },
+ {
+  "faq_index": 35,
+  "question_ar": "هل يلزم الوعد بمكافأة على شيء ضائع صاحبه؟",
+  "question_fr": "Une promesse de récompense (objet perdu) engage-t-elle son auteur ?",
+  "expected_code": "COC",
+  "expected_article": "19"
+ },
+ {
+  "faq_index": 45,
+  "question_ar": "هل تتحمل الدولة مسؤولية أخطاء أعوانها؟",
+  "question_fr": "L'État peut-il être tenu responsable des fautes de ses agents ?",
+  "expected_code": "COC",
+  "expected_article": "84"
+ },
+ {
+  "faq_index": 50,
+  "question_ar": "هل يسأل المدين عن أخطاء من يستعين بهم لتنفيذ عقده؟",
+  "question_fr": "Un débiteur répond-il des fautes de ceux qu'il emploie pour exécuter son contrat ?",
+  "expected_code": "COC",
+  "expected_article": "245"
+ },
+ {
+  "faq_index": 55,
+  "question_ar": "ما هو العربون؟",
+  "question_fr": "Que sont les arrhes ?",
+  "expected_code": "COC",
+  "expected_article": "303"
+ },
+ {
+  "faq_index": 64,
+  "question_ar": "ما هو عقد الشغل؟",
+  "question_fr": "Qu'est-ce qu'un contrat de travail ?",
+  "expected_code": "CT",
+  "expected_article": "6"
+ },
+ {
+  "faq_index": 65,
+  "question_ar": "كيف ينتهي عقد الشغل المحدد المدة؟",
+  "question_fr": "Comment prend fin un contrat de travail à durée déterminée ?",
+  "expected_code": "CT",
+  "expected_article": "14"
+ },
+ {
+  "faq_index": 68,
+  "question_ar": "هل يمكن طرد الأجير المريض؟",
+  "question_fr": "Un salarié malade peut-il être licencié ?",
+  "expected_code": "CT",
+  "expected_article": "20"
+ },
+ {
+  "faq_index": 70,
+  "question_ar": "ما هو التعويض الذي يتقاضاه الأجير بعقد غير محدد المدة عند طرده بعد فترة التجربة؟",
+  "question_fr": "Quelle indemnité reçoit un salarié en CDI licencié après la période d'essai ?",
+  "expected_code": "CT",
+  "expected_article": "22"
+ },
+ {
+  "faq_index": 72,
+  "question_ar": "ما هو التعويض عن الإنهاء التعسفي لعقد الشغل محدد المدة من قبل المؤجر؟",
+  "question_fr": "Quels dommages-intérêts en cas de rupture abusive d'un CDD par l'employeur ?",
+  "expected_code": "CT",
+  "expected_article": "24"
+ },
+ {
+  "faq_index": 75,
+  "question_ar": "ما هي مدة الاتفاقية الجماعية؟",
+  "question_fr": "Combien de temps dure une convention collective ?",
+  "expected_code": "CT",
+  "expected_article": "32"
+ },
+ {
+  "faq_index": 84,
+  "question_ar": "هل يسمح بعمل الليل للنساء والشبان من 14 إلى 18 سنة؟",
+  "question_fr": "Le travail de nuit est-il permis aux femmes et aux jeunes de 14 à 18 ans ?",
+  "expected_code": "CT",
+  "expected_article": "66"
+ },
+ {
+  "faq_index": 91,
+  "question_ar": "على من تنطبق المجلة التجارية؟",
+  "question_fr": "À qui s'applique le Code de commerce ?",
+  "expected_code": "CCOM",
+  "expected_article": "1"
+ },
+ {
+  "faq_index": 92,
+  "question_ar": "هل يجب على التاجر مسك محاسبة؟",
+  "question_fr": "Un commerçant doit-il tenir une comptabilité ?",
+  "expected_code": "CCOM",
+  "expected_article": "7"
+ },
+ {
+  "faq_index": 94,
+  "question_ar": "كم من الوقت يجب الاحتفاظ بالدفاتر التجارية؟",
+  "question_fr": "Combien de temps doit-on conserver les livres de commerce ?",
+  "expected_code": "CCOM",
+  "expected_article": "10"
+ },
+ {
+  "faq_index": 95,
+  "question_ar": "ما هو الأصل التجاري؟",
+  "question_fr": "Qu'est-ce qu'un fonds de commerce ?",
+  "expected_code": "CCOM",
+  "expected_article": "189"
+ },
+ {
+  "faq_index": 98,
+  "question_ar": "من يضمن خلاص السفتجة؟",
+  "question_fr": "Qui garantit le paiement d'une lettre de change ?",
+  "expected_code": "CCOM",
+  "expected_article": "274"
+ },
+ {
+  "faq_index": 100,
+  "question_ar": "ماذا لو صادف تاريخ استحقاق السفتجة يوم عطلة؟",
+  "question_fr": "Que se passe-t-il si l'échéance d'une lettre de change tombe un jour férié ?",
+  "expected_code": "CCOM",
+  "expected_article": "336"
+ },
+ {
+  "faq_index": 105,
+  "question_ar": "هل البنك مجبر على فتح حساب شيكات؟",
+  "question_fr": "Une banque est-elle obligée d'ouvrir un compte de chèques ?",
+  "expected_code": "CCOM",
+  "expected_article": "410"
+ },
+ {
+  "faq_index": 112,
+  "question_ar": "ما هي المحاكم المختصة في النزاعات المدنية والتجارية؟",
+  "question_fr": "Quels tribunaux connaissent des litiges civils et commerciaux ?",
+  "expected_code": "CPCC",
+  "expected_article": "1"
+ },
+ {
+  "faq_index": 114,
+  "question_ar": "هل يحق لأحد الأطراف الاطلاع على وثائق خصمه؟",
+  "question_fr": "Une partie a-t-elle le droit de consulter les pièces de son adversaire ?",
+  "expected_code": "CPCC",
+  "expected_article": "4"
+ },
+ {
+  "faq_index": 115,
+  "question_ar": "من يقوم بالإعلامات وينفذ الأحكام؟",
+  "question_fr": "Qui fait les significations et exécute les jugements ?",
+  "expected_code": "CPCC",
+  "expected_article": "5"
+ },
+ {
+  "faq_index": 120,
+  "question_ar": "ما هو المطلب المقابل؟",
+  "question_fr": "Qu'est-ce qu'une demande reconventionnelle ?",
+  "expected_code": "CPCC",
+  "expected_article": "28"
+ },
+ {
+  "faq_index": 125,
+  "question_ar": "هل يمكن إجبار محام أو طبيب على الشهادة؟",
+  "question_fr": "Un avocat ou un médecin peut-il être obligé de témoigner ?",
+  "expected_code": "CPCC",
+  "expected_article": "100"
+ },
+ {
+  "faq_index": 130,
+  "question_ar": "ماذا يحدث إذا تم إلغاء حكم منفذ وقتيا في الاستئناف؟",
+  "question_fr": "Que se passe-t-il si un jugement exécuté provisoirement est infirmé en appel ?",
+  "expected_code": "CPCC",
+  "expected_article": "150"
+ },
+ {
+  "faq_index": 141,
+  "question_ar": "ما الفرق بين الدعوى العمومية والدعوى المدنية؟",
+  "question_fr": "Qu'est-ce qu'une action publique et une action civile ?",
+  "expected_code": "CPP",
+  "expected_article": "1"
+ },
+ {
+  "faq_index": 142,
+  "question_ar": "هل يوقف سحب الشكاية التتبعات؟",
+  "question_fr": "Retirer sa plainte arrête-t-il les poursuites ?",
+  "expected_code": "CPP",
+  "expected_article": "3"
+ },
+ {
+  "faq_index": 143,
+  "question_ar": "كيف تنقضي الدعوى العمومية؟",
+  "question_fr": "Comment s'éteint l'action publique ?",
+  "expected_code": "CPP",
+  "expected_article": "4"
+ },
+ {
+  "faq_index": 144,
+  "question_ar": "ما هي آجال تقادم الدعوى العمومية؟",
+  "question_fr": "Quels sont les délais de prescription de l'action publique ?",
+  "expected_code": "CPP",
+  "expected_article": "5"
+ },
+ {
+  "faq_index": 150,
+  "question_ar": "إذا حفظ وكيل الجمهورية القضية فهل يمكن للضحية التحرك؟",
+  "question_fr": "Si le procureur classe l'affaire, la victime peut-elle agir ?",
+  "expected_code": "CPP",
+  "expected_article": "36"
+ },
+ {
+  "faq_index": 155,
+  "question_ar": "هل يمكن للموقوف الاتصال بمحاميه؟",
+  "question_fr": "Un détenu peut-il communiquer avec son avocat ?",
+  "expected_code": "CPP",
+  "expected_article": "70"
+ },
+ {
+  "faq_index": 160,
+  "question_ar": "في أي وقت يسمح بالتفتيش في المنزل؟",
+  "question_fr": "À quelle heure une perquisition à domicile est-elle permise ?",
+  "expected_code": "CPP",
+  "expected_article": "95"
+ },
+ {
+  "faq_index": 165,
+  "question_ar": "في أي أجل يمكن لوكيل الجمهورية استئناف قرار قاضي التحقيق؟",
+  "question_fr": "Dans quel délai le procureur peut-il faire appel d'une ordonnance du juge d'instruction ?",
+  "expected_code": "CPP",
+  "expected_article": "109"
+ },
+ {
+  "faq_index": 170,
+  "question_ar": "أي محكمة مختصة بالنظر في الجريمة؟",
+  "question_fr": "Quel tribunal est compétent pour juger une infraction ?",
+  "expected_code": "CPP",
+  "expected_article": "129"
+ }
+]

@@ -1,0 +1,827 @@
+{
+  "lang": {
+    "switch": "Langue de l'interface"
+  },
+  "nav": {
+    "home": "Accueil",
+    "startChat": "Démarrer un chat",
+    "chat": "Chat",
+    "codes": "Codes juridiques",
+    "login": "Connexion",
+    "signup": "Inscription",
+    "logout": "Se déconnecter",
+    "accountMenu": "Menu du compte",
+    "forum": "Forum",
+    "goForum": "Aller au forum",
+    "myVerification": "Ma vérification",
+    "space": "Mon espace",
+    "profile": "Mon profil",
+    "admin": "Administration"
+  },
+  "home": {
+    "title": "Qanoun-AI",
+    "hero": "Votre assistant juridique *propulsé par l'IA*",
+    "heroText": "Révolutionnez votre expérience juridique grâce à l'assistance de l'intelligence artificielle.",
+    "askChat": "Poser une question",
+    "codes": "Codes juridiques",
+    "imageAlt": "Drapeau et armoiries de la Tunisie",
+    "tagline": "Rencontrez votre expert juridique virtuel",
+    "slogan": "Une *question*, un *chat* à la fois",
+    "openChat": "Ouvrir le chat",
+    "newsletter": {
+      "title": "Abonnez-vous à la lettre d'information",
+      "text": "Recevez par e-mail les nouveautés du droit tunisien et de la plateforme. Vous pouvez vous désabonner à tout moment.",
+      "placeholder": "prenom.nom@exemple.com",
+      "aria": "Votre adresse e-mail",
+      "button": "S'abonner",
+      "success": "Presque fini : ouvrez l'e-mail envoyé à {{email}} et confirmez votre inscription. Pensez à regarder dans les courriers indésirables.",
+      "already": "Cette adresse est déjà inscrite à la lettre d'information.",
+      "sending": "Envoi…",
+      "accountHint": "Adresse de votre compte (vous pouvez la modifier)."
+    }
+  },
+  "auth": {
+    "signinTitle": "Connexion",
+    "signinSubtitle": "Connectez-vous pour utiliser le chat juridique.",
+    "noAccount": "Pas encore de compte ?",
+    "createAccount": "Créer un compte",
+    "email": "Adresse e-mail",
+    "password": "Mot de passe",
+    "confirm": "Confirmer le mot de passe",
+    "signinButton": "Se connecter",
+    "signingIn": "Connexion…",
+    "signupTitle": "Créer un compte",
+    "signupSubtitle": "Choisissez votre profil, puis renseignez vos informations.",
+    "alreadyRegistered": "Déjà inscrit ?",
+    "signinLink": "Se connecter",
+    "iAm": "Je suis",
+    "profile": "Profil",
+    "fullName": "Nom complet",
+    "barNumber": "Numéro d'inscription au barreau",
+    "barHint": "Votre compte sera « en attente » : un administrateur compare ces informations avec l'annuaire de l'Ordre national des avocats. Vous pourrez répondre au forum une fois vérifié. Écrivez votre nom complet comme dans l'annuaire.",
+    "passwordHint": "8 caractères minimum, avec une majuscule, une minuscule, un chiffre et un caractère spécial.",
+    "creating": "Création du compte…",
+    "createButton": "Créer mon compte",
+    "role": {
+      "Citoyen": "Citoyen",
+      "CitoyenDesc": "Je cherche une information juridique.",
+      "Lawyer": "Avocat",
+      "LawyerDesc": "Je suis inscrit au barreau (numéro d'inscription demandé).",
+      "Admin": "Administrateur"
+    },
+    "err": {
+      "emailRequired": "L'adresse e-mail est obligatoire.",
+      "emailInvalid": "L'adresse e-mail n'est pas valide.",
+      "passwordRequired": "Le mot de passe est obligatoire.",
+      "pwMin": "Le mot de passe doit contenir au moins 8 caractères.",
+      "pwUpper": "Ajoutez au moins une majuscule.",
+      "pwLower": "Ajoutez au moins une minuscule.",
+      "pwDigit": "Ajoutez au moins un chiffre.",
+      "pwSpecial": "Ajoutez au moins un caractère spécial (! ? # @ …).",
+      "confirmMismatch": "Les deux mots de passe sont différents.",
+      "nameRequired": "Le nom complet est obligatoire.",
+      "roleRequired": "Choisissez un profil.",
+      "barRequired": "Le numéro d'inscription au barreau est obligatoire.",
+      "invalidCredentials": "E-mail ou mot de passe incorrect.",
+      "barRequiredApi": "Le numéro d'inscription au barreau est obligatoire pour un avocat.",
+      "barTaken": "Ce numéro d'inscription au barreau est déjà enregistré.",
+      "roleInvalid": "Le profil choisi est invalide.",
+      "emailTaken": "Cette adresse e-mail est déjà utilisée.",
+      "serverPwMin": "Le mot de passe doit contenir au moins 8 caractères.",
+      "serverPwUpper": "Le mot de passe doit contenir au moins une majuscule.",
+      "serverPwLower": "Le mot de passe doit contenir au moins une minuscule.",
+      "serverPwDigit": "Le mot de passe doit contenir au moins un chiffre.",
+      "serverPwSpecial": "Le mot de passe doit contenir au moins un caractère spécial.",
+      "network": "Impossible de joindre le serveur. Vérifiez qu'il est lancé et que son adresse est correcte.",
+      "server": "Le serveur a rencontré une erreur. Réessayez dans un instant.",
+      "generic": "La demande a échoué. Réessayez.",
+      "unexpected": "Réponse inattendue du serveur.",
+      "loginFailed": "La connexion a échoué. Réessayez.",
+      "registerFailed": "L'inscription a échoué. Réessayez.",
+      "tooMany": "Trop d'essais en peu de temps. Attendez une minute, puis recommencez.",
+      "locked": "Trop d'erreurs : ce compte est bloqué pendant 15 minutes. Vous pouvez aussi choisir un nouveau mot de passe avec « Mot de passe oublié ? ».",
+      "suspended": "Ce compte a été suspendu par un administrateur.",
+      "linkInvalid": "Ce lien n'est plus valable. Demandez-en un nouveau.",
+      "wrongPassword": "Le mot de passe actuel est incorrect."
+    },
+    "forgot": "Mot de passe oublié ?"
+  },
+  "legal": {
+    "langAria": "Langue d'affichage des articles",
+    "article": "Article {{num}}",
+    "example": "Exemple",
+    "inForce": "En vigueur",
+    "repealed": "Abrogé",
+    "source": "Voir la source officielle",
+    "data": {
+      "loading": "Chargement des textes juridiques…",
+      "error": "Impossible de charger les textes juridiques : {{message}}. Vérifiez que le fichier <code>public/data/articles.json</code> existe.",
+      "demo": "Données de démonstration : remplacez <code>public/data/articles.json</code> par le JSON de la collecte (un article par entrée) pour afficher les vrais textes."
+    },
+    "codes": {
+      "title": "Codes juridiques",
+      "subtitle": "Parcourez les textes de loi tunisiens, un code par page.",
+      "count": "Articles : {{n}}",
+      "inForceCount": "En vigueur : {{n}}",
+      "none": "Aucun code disponible pour le moment.",
+      "fr": "Français",
+      "ar": "Arabe",
+      "both": "FR + AR"
+    },
+    "detail": {
+      "back": "← Tous les codes",
+      "defaultTitle": "Code",
+      "notFound": "Ce code est introuvable. Retournez à la",
+      "codeList": "liste des codes",
+      "filterPlaceholder": "Filtrer dans ce code (mot, numéro d'article…)",
+      "filterAria": "Filtrer les articles de ce code",
+      "noMatch": "Aucun article ne correspond à ce filtre.",
+      "since": "en vigueur depuis le {{date}}",
+      "reference": "Autre édition en ligne",
+      "showAll": "Afficher tout le code"
+    },
+    "frOnly": "Texte disponible en français uniquement.",
+    "showAll": "Afficher tout l’article",
+    "showLess": "Réduire",
+    "arOnly": "Texte disponible en arabe uniquement.",
+    "edition": "Source : Imprimerie officielle de la République tunisienne (IORT), édition à jour au {{date}}.",
+    "frIncomplete": "Le texte français de cet article est incomplet dans nos données. Consultez le texte arabe, qui est complet.",
+    "oldVersion": "Ancienne version",
+    "changed": {
+      "abroge": "Article abrogé par la {{loi}}. Le texte ci-dessous n’est plus applicable.",
+      "remplace": "Article remplacé par la {{loi}}. Le texte ci-dessous est l’ancienne version.",
+      "partiel": "Article modifié en partie par la {{loi}}. Le texte ci-dessous est antérieur à cette loi.",
+      "link": "Lire la loi"
+    },
+    "arOutdated": "Version arabe non affichée : elle est antérieure à la dernière modification de cet article.",
+    "frOutdated": "Version française non affichée : elle est antérieure à la dernière modification de cet article, ou ne lui correspond pas.",
+    "editionYear": "Source : Imprimerie officielle de la République tunisienne (IORT), édition {{date}}.",
+    "seeArabic": "Voir le texte arabe",
+    "seeFrench": "Voir le texte français"
+  },
+  "chat": {
+    "newChat": "Nouvelle discussion",
+    "previousChats": "Discussions précédentes",
+    "deleteChat": "Supprimer la discussion",
+    "options": "Options",
+    "help": "Comment puis-je vous aider aujourd'hui ?",
+    "askPlaceholder": "Posez une question à Qanoun-AI…",
+    "typePlaceholder": "Écrivez votre question à Qanoun-AI…",
+    "defaultPlaceholder": "Écrivez votre question ici",
+    "thanks": "Merci ! L'administrateur verra la question et la réponse, pas votre nom.",
+    "copied": "Message copié dans le presse-papiers !",
+    "samples": {
+      "0": "Quel est le délai de préavis en cas de licenciement ?",
+      "1": "Quelles sont les conditions nécessaires pour demander le divorce en Tunisie ?",
+      "2": "Quels sont les droits des employés en cas de licenciement abusif en Tunisie ?",
+      "3": "Qu'est-ce qu'un fonds de commerce ?",
+      "4": "Comment est réparti l'héritage entre les héritiers en Tunisie selon la loi ?",
+      "5": "À partir de quel âge peut-on se marier en Tunisie ?",
+      "6": "Qui a la garde de l'enfant après un divorce ?",
+      "7": "Quels sont les droits des locataires en cas de non-paiement du loyer en Tunisie ?"
+    },
+    "thinking": "Je cherche les articles de loi, puis je rédige la réponse… Cela prend de quelques secondes à quelques minutes.",
+    "sources": "Sources",
+    "articleAbbr": "art.",
+    "faqDraft": "FAQ non validée",
+    "noAnswer": "Je ne trouve pas de réponse dans les textes juridiques disponibles.",
+    "err": {
+      "network": "Le service de réponse est injoignable. Vérifiez qu'il est démarré, puis réessayez.",
+      "timeout": "La réponse prend trop de temps. Réessayez dans un instant.",
+      "unauthorized": "Votre session n'est pas acceptée par le service de réponse. Reconnectez-vous, puis réessayez.",
+      "busy": "Le service est occupé. Réessayez dans un instant.",
+      "invalid": "La question n'a pas pu être traitée. Reformulez-la, puis réessayez.",
+      "server": "Le service de réponse a rencontré une erreur. Réessayez plus tard.",
+      "review": "Votre avis n'a pas été enregistré. Réessayez.",
+      "reviewsMax": "Vous avez donné beaucoup d'avis aujourd'hui. Réessayez demain."
+    },
+    "copy": "Copier",
+    "like": "Réponse utile",
+    "dislike": "Réponse inutile",
+    "regenerate": "Reposer la question",
+    "closeMenu": "Fermer le menu",
+    "written": "Réponse rédigée automatiquement à partir des articles cités. Vérifiez-les avant d'agir. En cas de doute, demandez à un avocat sur le [forum](/forum).",
+    "privacy": "N'écrivez pas de nom, de numéro ni d'adresse : votre question peut être envoyée à un service d'IA externe.",
+    "opinionRemoved": "Votre avis est retiré.",
+    "askLawyer": "Demander à un avocat"
+  },
+  "notFound": {
+    "title": "Aucun résultat",
+    "text": "Cette page n'existe pas. Vérifiez l'adresse ou retournez à l'accueil.",
+    "home": "Retour à l'accueil"
+  },
+  "theme": {
+    "toDark": "Passer en mode sombre",
+    "toLight": "Passer en mode clair"
+  },
+  "forum": {
+    "title": "Forum juridique",
+    "subtitle": "Les citoyens posent leurs questions, les avocats vérifiés y répondent.",
+    "ask": "Poser une question",
+    "loginToAsk": "Connectez-vous avec un compte citoyen pour poser une question.",
+    "lawyerNote": "Vous êtes connecté en tant qu'avocat : ouvrez une question pour y répondre.",
+    "searchPlaceholder": "Rechercher une question…",
+    "filterCategory": "Filtrer par catégorie",
+    "allCategories": "Toutes les catégories",
+    "unansweredOnly": "Questions sans réponse uniquement",
+    "count": "Nombre de questions : {{n}}",
+    "none": "Aucune question pour le moment.",
+    "noMatch": "Aucune question ne correspond à votre recherche.",
+    "more": "Afficher plus de questions",
+    "answersCount": "Réponses : {{n}}",
+    "unanswered": "Sans réponse",
+    "by": "Par {{name}} · {{date}}",
+    "loading": "Chargement…",
+    "loadFailed": "Impossible de charger le forum.",
+    "backToForum": "← Retour au forum",
+    "category": {
+      "famille": "Famille et héritage",
+      "travail": "Travail",
+      "penal": "Pénal",
+      "immobilier": "Immobilier et logement",
+      "societes": "Sociétés et commerce",
+      "civil": "Civil et contrats",
+      "autre": "Autre"
+    },
+    "new": {
+      "title": "Poser une question",
+      "subtitle": "Décrivez votre situation. Un avocat vérifié pourra vous répondre. Ne publiez pas de données personnelles sensibles (numéro de carte d'identité, adresse…).",
+      "onlyCitizen": "Seuls les comptes citoyens peuvent poser une question. Les avocats répondent aux questions existantes.",
+      "qTitle": "Titre de la question",
+      "qTitleHint": "Une phrase claire (10 à 150 caractères).",
+      "qCategory": "Catégorie",
+      "qBody": "Détails de votre situation",
+      "qBodyHint": "Entre 20 et 4000 caractères.",
+      "submit": "Publier la question",
+      "submitting": "Publication…",
+      "fromChat": "Question reprise du chat. Relisez-la avant de la publier : tout le monde pourra la lire, avec votre nom."
+    },
+    "detail": {
+      "answersTitle": "Réponses des avocats",
+      "noAnswers": "Aucun avocat n'a encore répondu.",
+      "yourAnswer": "Votre réponse",
+      "sendAnswer": "Publier la réponse",
+      "sending": "Publication…",
+      "onlyLawyers": "Seuls les avocats vérifiés peuvent répondre aux questions.",
+      "loginToAnswer": "Connectez-vous avec un compte avocat pour répondre.",
+      "disclaimer": "Les réponses du forum sont des informations générales : elles ne remplacent pas une consultation juridique.",
+      "verifiedBadge": "Avocat vérifié",
+      "unverifiedBadge": "Avocat non vérifié"
+    },
+    "err": {
+      "titleMin": "Le titre doit contenir au moins 10 caractères.",
+      "titleMax": "Le titre ne doit pas dépasser 150 caractères.",
+      "categoryRequired": "Choisissez une catégorie.",
+      "bodyMin": "Décrivez votre situation en au moins 20 caractères.",
+      "bodyMax": "Le texte ne doit pas dépasser 4000 caractères.",
+      "answerMin": "La réponse doit contenir au moins 20 caractères.",
+      "answerMax": "La réponse ne doit pas dépasser 4000 caractères.",
+      "loginRequired": "Connectez-vous pour continuer.",
+      "forbidden": "Votre profil n'a pas le droit d'effectuer cette action.",
+      "notFound": "Ce message est introuvable. Il a peut-être été supprimé.",
+      "reasonRequired": "Choisissez une raison."
+    },
+    "deletedAuthor": "Compte supprimé",
+    "delete": {
+      "open": "Supprimer",
+      "ask": "Supprimer définitivement ce message ?",
+      "askQuestion": "Supprimer définitivement cette question et toutes ses réponses ?"
+    },
+    "report": {
+      "open": "Signaler",
+      "question": "Pourquoi signalez-vous ce message ?",
+      "comment": "Précisions (facultatif)",
+      "submit": "Envoyer le signalement",
+      "done": "Merci. Un administrateur va lire ce message.",
+      "reasons": {
+        "insulte": "Insulte ou propos haineux",
+        "donnees": "Données personnelles",
+        "publicite": "Publicité",
+        "faux": "Information fausse ou dangereuse",
+        "autre": "Autre raison"
+      }
+    },
+    "categoryShort": {
+      "famille": "Famille",
+      "travail": "Travail",
+      "penal": "Pénal",
+      "immobilier": "Logement",
+      "societes": "Sociétés",
+      "civil": "Civil",
+      "autre": "Autre"
+    }
+  },
+  "lawyer": {
+    "title": "Vérification de mon compte d'avocat",
+    "subtitle": "Seuls les avocats vérifiés répondent au forum. La vérification se renouvelle chaque année.",
+    "section": "Section du tableau",
+    "governorate": "Gouvernorat",
+    "choose": "Choisir…",
+    "sections": {
+      "cassation": "Cassation",
+      "appel": "Appel",
+      "stage": "Stagiaire"
+    },
+    "status": {
+      "pending": "En attente",
+      "code_sent": "Code à saisir",
+      "verified": "Vérifié",
+      "expired": "À renouveler",
+      "rejected": "Refusé"
+    },
+    "explain": {
+      "pending": "Un administrateur va comparer vos informations avec l'annuaire de l'Ordre. S'il vous y trouve, il enverra un code à l'e-mail ou au téléphone publié par l'Ordre. Vous n'avez rien à faire pour le moment.",
+      "code_sent": "Un code vous est envoyé à l'e-mail ou au téléphone publié par l'Ordre, qui peut être différent de celui de ce compte.",
+      "verified": "Votre compte a été vérifié le {{verified}}. Cette vérification est valable 12 mois, jusqu'au {{date}}. Vous pouvez répondre aux questions du forum.",
+      "expired": "Votre vérification a pris fin le {{date}}. Un administrateur doit la renouveler avant que vous puissiez répondre de nouveau.",
+      "rejected": "Votre demande a été refusée, ou votre vérification retirée. Corrigez vos informations pour la renvoyer. Motif :"
+    },
+    "missingInfo": "Il manque votre section ou votre gouvernorat. Corrigez vos informations pour que l'administrateur puisse vous trouver dans l'annuaire.",
+    "correct": "Corriger mes informations",
+    "correctTitle": "Corriger mes informations",
+    "correctHelp": "La vérification recommence : un code déjà reçu ne sera plus valable.",
+    "sendAgain": "Envoyer la demande",
+    "cancel": "Annuler",
+    "sending": "Envoi…",
+    "codeTitle": "Saisir le code reçu",
+    "codeHelp": "Huit chiffres, valables jusqu'au {{date}}. Après cinq erreurs, il faudra un nouveau code.",
+    "code": "Code",
+    "confirmCode": "Confirmer",
+    "attemptsLeft": "Essais restants : {{n}}",
+    "notice": "Votre compte d'avocat n'est pas vérifié : vous pouvez lire les questions, mais pas y répondre.",
+    "noticeCode": "Pour répondre aux questions, saisissez le code envoyé au contact publié par l'Ordre.",
+    "err": {
+      "section": "Choisissez votre section.",
+      "governorate": "Choisissez votre gouvernorat.",
+      "notVerified": "Votre compte d'avocat n'est pas vérifié : la réponse n'a pas été publiée.",
+      "codeFormat": "Le code contient huit chiffres.",
+      "wrongCode": "Ce code est incorrect.",
+      "tooMany": "Trop d'erreurs : ce code n'est plus valable. Demandez-en un nouveau à l'administrateur.",
+      "noCode": "Aucun code valable pour ce compte. Demandez-en un nouveau à l'administrateur.",
+      "locked": "Un profil vérifié ne peut pas être modifié.",
+      "missing": "Ce profil d'avocat est introuvable.",
+      "changed": "Ce profil vient de changer. Rechargez la page et recommencez."
+    },
+    "governorates": {
+      "tunis": "Tunis",
+      "ariana": "Ariana",
+      "ben-arous": "Ben Arous",
+      "manouba": "Manouba",
+      "nabeul": "Nabeul",
+      "zaghouan": "Zaghouan",
+      "bizerte": "Bizerte",
+      "beja": "Béja",
+      "jendouba": "Jendouba",
+      "kef": "Le Kef",
+      "siliana": "Siliana",
+      "sousse": "Sousse",
+      "monastir": "Monastir",
+      "mahdia": "Mahdia",
+      "sfax": "Sfax",
+      "kairouan": "Kairouan",
+      "kasserine": "Kasserine",
+      "sidi-bouzid": "Sidi Bouzid",
+      "gabes": "Gabès",
+      "medenine": "Médenine",
+      "tataouine": "Tataouine",
+      "gafsa": "Gafsa",
+      "tozeur": "Tozeur",
+      "kebili": "Kébili"
+    }
+  },
+  "admin": {
+    "title": "Vérifier les avocats",
+    "subtitle": "Cherchez chaque personne dans l'annuaire de l'Ordre et comparez le nom, la section et le gouvernorat.",
+    "filter": "Filtrer par état",
+    "tabs": {
+      "todo": "À vérifier",
+      "renew": "À renouveler",
+      "verified": "Vérifiés",
+      "rejected": "Refusés"
+    },
+    "empty": {
+      "todo": "Aucune demande à vérifier.",
+      "renew": "Aucune vérification à renouveler dans les 30 prochains jours.",
+      "verified": "Aucun avocat vérifié pour le moment.",
+      "rejected": "Aucune demande refusée."
+    },
+    "registered": "Inscrit le",
+    "accountEmail": "E-mail du compte (non vérifié)",
+    "sharedNumber": "Un autre compte utilise le même numéro. Une seule de ces personnes peut être le vrai titulaire.",
+    "reasonGiven": "Motif :",
+    "verifiedOn": "Vérifié le {{date}}, valable jusqu'au {{until}}.",
+    "byCode": "Code confirmé.",
+    "waitingCode": "Un code a été créé, valable jusqu'au {{date}}. Il ne peut plus être affiché : créez-en un nouveau s'il est perdu.",
+    "openDirectory": "Ouvrir l'annuaire de l'Ordre",
+    "createCode": "Créer un code",
+    "newCode": "Créer un nouveau code",
+    "codeReady": "Code :",
+    "codeWhere": "Envoyez ce message à l'e-mail ou au téléphone publié par l'Ordre, jamais à l'e-mail du compte.",
+    "message": "Bonjour,\nUn compte d'avocat au nom de {{name}} a été créé sur Qanoun-AI. Si c'est vous, connectez-vous et saisissez ce code : {{code}}\n{{url}}\nIl est valable jusqu'au {{date}}. Si vous n'avez pas créé ce compte, ne donnez ce code à personne et prévenez-nous : le compte sera refusé.",
+    "copyMessage": "Copier le message",
+    "copied": "Message copié.",
+    "codeOnce": "Le code disparaît quand vous quittez cette page.",
+    "approve": {
+      "open": "Approuver sans code",
+      "label": "Comment l'identité a-t-elle été vérifiée ?",
+      "hint": "Exemple : carte professionnelle vue, inscription confirmée par téléphone par l'Ordre le 5 janvier.",
+      "submit": "Approuver"
+    },
+    "renew": {
+      "open": "Renouveler pour 12 mois",
+      "label": "Qu'avez-vous contrôlé ?",
+      "hint": "Exemple : toujours présent dans l'annuaire de l'Ordre, même section.",
+      "submit": "Renouveler"
+    },
+    "reject": {
+      "open": "Refuser",
+      "label": "Motif du refus (l'avocat le lira)",
+      "hint": "Exemple : nom introuvable dans l'annuaire de l'Ordre.",
+      "submit": "Refuser la demande"
+    },
+    "revoke": {
+      "open": "Retirer la vérification",
+      "label": "Motif du retrait (l'avocat le lira)",
+      "hint": "Ses réponses restent au forum, sans le badge « Avocat vérifié ».",
+      "submit": "Retirer la vérification"
+    },
+    "err": {
+      "noteMin": "Écrivez au moins 10 caractères.",
+      "noteMax": "Ne dépassez pas 500 caractères.",
+      "alreadyVerified": "Cet avocat est déjà vérifié.",
+      "suspendAdmin": "Un administrateur ne peut pas être suspendu.",
+      "userMissing": "Ce compte est introuvable. Il a peut-être été supprimé.",
+      "noSubscriber": "Aucun abonné n'a encore confirmé son adresse.",
+      "noEmail": "Aucun service d'e-mail n'est branché. Lancez 5-⁠emails.bat."
+    },
+    "nav": {
+      "label": "Pages d'administration",
+      "dashboard": "Tableau de bord",
+      "moderation": "Modération",
+      "lawyers": "Avocats",
+      "users": "Utilisateurs",
+      "letter": "Lettre d'information",
+      "reviews": "Avis sur le chat"
+    },
+    "email": {
+      "folder": "Mode test : aucun service d'e-mail n'est branché. Les messages sont enregistrés dans le dossier « e-mails-de-test » de l'API au lieu d'être envoyés. Lancez 5-⁠emails.bat pour brancher un service.",
+      "none": "Aucun service d'e-mail n'est branché : aucun message ne part (mot de passe oublié, confirmations, lettre). Lancez 5-⁠emails.bat."
+    },
+    "sendTo": "E-mail publié par l'Ordre (facultatif)",
+    "sendToHint": "Rempli : la plateforme envoie le code à cette adresse. Vide : le code s'affiche et vous le transmettez vous-même. N'écrivez jamais ici l'e-mail du compte.",
+    "createAndSend": "Créer le code et l'envoyer",
+    "sentTo": "Le code part à l'adresse {{email}}. Vous n'avez rien d'autre à faire ; voici le message au cas où l'e-mail n'arriverait pas :",
+    "notSent": "L'e-mail n'a pas été envoyé à {{email}} : aucun service d'e-mail n'est branché sur cet ordinateur. Copiez le message ci-dessous et envoyez-le vous-même à cette adresse. Pour que la plateforme l'envoie, lancez 5-⁠emails.bat.",
+    "dashboard": {
+      "title": "Tableau de bord",
+      "todo": "À traiter",
+      "nothing": "Rien à traiter pour le moment.",
+      "todoItems": {
+        "reports": "Signalements au forum",
+        "pending": "Avocats à vérifier",
+        "toRenew": "Vérifications d'avocats à renouveler",
+        "chat": "Réponses du chat à revoir"
+      },
+      "users": "Comptes",
+      "lawyers": "Avocats vérifiés",
+      "forum": "Questions au forum",
+      "letter": "Abonnés à la lettre",
+      "letterDetail": "À confirmer : {{waiting}}",
+      "signups": "Nouveaux comptes",
+      "table": "Voir les nombres dans un tableau"
+    },
+    "moderation": {
+      "title": "Modération du forum",
+      "subtitle": "Masquer retire un message du forum, et il peut revenir. Supprimer est définitif.",
+      "tabs": {
+        "open": "À traiter",
+        "hidden": "Masqués"
+      },
+      "empty": {
+        "open": "Aucun message signalé.",
+        "hidden": "Aucun message masqué."
+      },
+      "kind": {
+        "questions": "Question",
+        "answers": "Réponse"
+      },
+      "hiddenBadge": "Masqué",
+      "reports": "Signalements : {{n}}",
+      "open": "Voir au forum",
+      "dismiss": "Garder le message",
+      "restore": "Rétablir le message",
+      "delete": "Supprimer",
+      "deleteAsk": "Supprimer définitivement ce message ?",
+      "deleteAskAnswers": "Supprimer définitivement cette question et ses réponses ({{n}}) ?",
+      "hide": {
+        "open": "Masquer",
+        "label": "Motif (l'auteur le lira)",
+        "hint": "Exemple : le message contient le numéro de téléphone d'une autre personne.",
+        "submit": "Masquer le message"
+      }
+    },
+    "users": {
+      "title": "Utilisateurs",
+      "subtitle": "Une personne suspendue ne peut plus se connecter. Ses messages restent au forum.",
+      "search": "Nom ou adresse e-mail",
+      "searchButton": "Rechercher",
+      "count": "Comptes trouvés : {{n}}",
+      "suspended": "Suspendu",
+      "facts": "Inscrit le {{date}} · Messages au forum : {{n}}",
+      "reactivate": "Réactiver",
+      "suspend": {
+        "open": "Suspendre",
+        "label": "Motif de la suspension",
+        "hint": "Seuls les administrateurs le lisent. Exemple : publicité répétée malgré deux avertissements.",
+        "submit": "Suspendre le compte"
+      },
+      "previous": "Précédent",
+      "next": "Suivant",
+      "page": "Page {{page}} sur {{pages}}"
+    },
+    "letter": {
+      "title": "Lettre d'information",
+      "subtitle": "La lettre part seulement aux personnes qui ont confirmé leur adresse. Chaque e-mail contient un lien pour se désabonner.",
+      "write": "Écrire une lettre",
+      "subject": "Objet",
+      "body": "Texte",
+      "bodyHint": "Texte simple, entre 20 et 10 000 caractères. Écrivez en français et en arabe si vos abonnés lisent les deux.",
+      "send": "Envoyer…",
+      "ask": "Envoyer cette lettre maintenant ? Nombre de destinataires : {{n}}",
+      "sendNow": "Oui, envoyer",
+      "queued": "Lettre mise en file d'attente. Destinataires : {{n}}. Gardez l'API ouverte jusqu'à la fin de l'envoi.",
+      "limit": "Attention : une offre gratuite limite les envois par jour ({{n}} chez Brevo). Au-delà, des messages seront refusés.",
+      "subscribers": "Abonnés confirmés : {{n}} (à confirmer : {{waiting}})",
+      "export": "Exporter pour Excel (CSV)",
+      "email": "Adresse e-mail",
+      "since": "Inscrit le",
+      "empty": "Aucun abonné pour le moment.",
+      "confirmed": "Confirmé, inscrit le {{date}}",
+      "waiting": "À confirmer, inscrit le {{date}}",
+      "remove": "Retirer",
+      "removeAsk": "Retirer cette adresse de la liste ?",
+      "subjectError": "L'objet doit contenir entre 5 et 150 caractères.",
+      "bodyError": "Le texte doit contenir entre 20 et 10 000 caractères."
+    },
+    "reviews": {
+      "title": "Avis sur le chat",
+      "subtitle": "Les réponses jugées utiles ou inutiles, sans le nom des personnes.",
+      "bad": "Inutiles",
+      "good": "Utiles",
+      "answer": "Voir la réponse",
+      "done": "Marquer comme traité",
+      "empty": "Aucun avis dans cette liste."
+    }
+  },
+  "account": {
+    "hidden": "Masqué par un administrateur. Motif :",
+    "myQuestions": "Mes questions",
+    "noQuestions": "Vous n'avez pas encore posé de question au forum.",
+    "newAnswers": "Nouvelles réponses : {{n}}",
+    "stats": {
+      "questions": "Questions posées",
+      "answered": "Questions avec réponse",
+      "newAnswers": "Nouvelles réponses"
+    },
+    "favorites": {
+      "title": "Articles favoris ({{n}})",
+      "empty": "Aucun favori. Touchez l'étoile d'un article pour le retrouver ici.",
+      "more": "Afficher plus",
+      "add": "Ajouter aux favoris",
+      "remove": "Retirer des favoris",
+      "browse": "Parcourir les codes"
+    },
+    "lawyer": {
+      "until": "Vérifié jusqu'au {{date}}. Jours restants : {{n}}.",
+      "renewSoon": "Votre vérification se termine bientôt. L'administrateur contrôlera de nouveau l'annuaire de l'Ordre pour la renouveler.",
+      "openVerification": "Voir le détail",
+      "domains": "Vos domaines. Sans choix, toutes les questions sont affichées.",
+      "saveDomains": "Enregistrer mes domaines",
+      "unanswered": "Questions sans réponse ({{n}})",
+      "noUnanswered": "Aucune question sans réponse dans vos domaines.",
+      "answers": "Mes réponses ({{n}})",
+      "noAnswers": "Vous n'avez pas encore répondu au forum."
+    },
+    "info": "Mes informations",
+    "since": "Compte créé le {{date}}",
+    "notifications": "Recevoir un e-mail quand un avocat répond à une de mes questions",
+    "save": "Enregistrer",
+    "saved": "Modifications enregistrées.",
+    "password": "Mot de passe",
+    "passwordHelp": "Après le changement, vos autres appareils seront déconnectés.",
+    "currentPassword": "Mot de passe actuel",
+    "newPassword": "Nouveau mot de passe",
+    "changePassword": "Changer le mot de passe",
+    "passwordChanged": "Mot de passe changé.",
+    "delete": {
+      "title": "Supprimer mon compte",
+      "help": "La suppression est définitive : profil, favoris et abonnement à la lettre sont effacés.",
+      "open": "Supprimer mon compte…",
+      "posts": "Supprimer aussi mes messages du forum ({{n}})",
+      "postsHint": "Sinon, ils restent sous le nom « Compte supprimé ». Une question supprimée part avec ses réponses.",
+      "password": "Votre mot de passe, pour confirmer",
+      "submit": "Supprimer définitivement"
+    },
+    "forgot": {
+      "title": "Mot de passe oublié",
+      "subtitle": "Écrivez l'adresse de votre compte : nous y enverrons un lien valable une heure.",
+      "submit": "Recevoir le lien",
+      "sent": "Si un compte existe avec cette adresse, un e-mail vient d'y être envoyé. Pensez à regarder dans les courriers indésirables.",
+      "back": "Retour à la connexion"
+    },
+    "reset": {
+      "title": "Nouveau mot de passe",
+      "askAgain": "Demander un autre lien",
+      "done": "Votre mot de passe a été changé. Connectez-vous."
+    },
+    "letter": {
+      "title": "Lettre d'information",
+      "confirm": {
+        "ask": "Voulez-vous recevoir la lettre d'information de Qanoun-AI ?",
+        "submit": "Confirmer mon inscription",
+        "done": "Merci, votre inscription est confirmée."
+      },
+      "unsubscribe": {
+        "ask": "Voulez-vous ne plus recevoir la lettre d'information ?",
+        "submit": "Me désabonner",
+        "done": "C'est fait : votre adresse a été effacée de la liste."
+      }
+    },
+    "err": {
+      "nameLocked": "Un avocat ne peut pas changer son nom : il a été comparé avec l'annuaire de l'Ordre.",
+      "adminDelete": "Un compte administrateur ne se supprime pas ici.",
+      "favorite": "Cet article ne peut pas être enregistré.",
+      "favoritesMax": "Vous avez atteint le nombre maximal de favoris. Retirez-en un pour continuer.",
+      "photoSize": "Cette photo est trop lourde. Choisissez une image de moins de 15 Mo.",
+      "photoFormat": "Ce fichier n'est pas une photo lisible. Choisissez une image JPEG, PNG ou WebP."
+    },
+    "photo": {
+      "choose": "Choisir une photo",
+      "change": "Changer la photo",
+      "remove": "Retirer la photo",
+      "crop": "Cadrer la photo",
+      "cropHelp": "Faites glisser la photo pour la placer dans le cercle, ou utilisez les flèches du clavier.",
+      "zoom": "Agrandir",
+      "save": "Enregistrer la photo",
+      "help": "Votre photo est visible par vous et par l'administrateur seulement. Elle n'apparaît pas au forum.",
+      "helpLawyer": "Votre photo est publique : elle apparaît à côté de vos réponses au forum."
+    }
+  },
+  "board": {
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "greeting": "Bonjour,",
+    "searchUser": "Chercher un utilisateur",
+    "tagline": {
+      "admin": "Espace d'administration",
+      "lawyer": "Espace avocat",
+      "citizen": "Mon espace personnel"
+    },
+    "hello": {
+      "admin": "Voici l'activité de la plateforme.",
+      "lawyer": "Voici les questions qui vous attendent.",
+      "citizen": "Voici vos questions et les réponses reçues."
+    },
+    "nav": {
+      "label": "Pages de mon espace",
+      "site": "Le site",
+      "favorites": "Articles favoris",
+      "toAnswer": "Questions à traiter",
+      "myAnswers": "Mes réponses"
+    },
+    "promo": {
+      "admin": {
+        "text": "Écrivez à vos abonnés en français, en arabe ou dans les deux langues.",
+        "button": "Écrire une lettre"
+      },
+      "lawyer": {
+        "text": "Choisissez vos domaines pour voir d'abord les questions qui vous concernent.",
+        "button": "Choisir mes domaines"
+      },
+      "citizen": {
+        "text": "Posez votre question au forum. Un avocat pourra vous répondre.",
+        "button": "Poser une question"
+      }
+    },
+    "bells": {
+      "reports": "Signalements à traiter : {{n}}",
+      "pending": "Avocats à vérifier : {{n}}",
+      "toRenew": "Vérifications à renouveler : {{n}}",
+      "unanswered": "Questions sans réponse : {{n}}",
+      "verification": "Votre vérification n'est pas terminée",
+      "newAnswers": "Nouvelles réponses : {{n}}"
+    },
+    "period": {
+      "7d": "7 derniers jours",
+      "30d": "30 derniers jours",
+      "12m": "12 derniers mois"
+    },
+    "added": "+{{n}} sur la période",
+    "suspended": "Suspendus : {{n}}",
+    "waiting": "En attente : {{n}}",
+    "noAnswer": "Sans réponse : {{n}}",
+    "shares": "En un coup d'œil",
+    "showNumbers": "Afficher les nombres",
+    "ofTotal": "{{part}} sur {{total}}",
+    "share": {
+      "answered": "Questions avec réponse",
+      "confirmed": "Abonnés confirmés",
+      "read": "Réponses lues"
+    },
+    "export": "Exporter en CSV",
+    "forumYear": "Questions et réponses sur 12 mois",
+    "questions": "Questions",
+    "answers": "Réponses",
+    "month": "Mois",
+    "day": "Jour",
+    "byCategory": "Questions par domaine",
+    "waitingByCategory": "Questions sans réponse, par domaine",
+    "noQuestionPeriod": "Aucune question sur cette période.",
+    "recent": "Dernières questions",
+    "recentHelp": "Les questions les plus récentes du forum.",
+    "noQuestion": "Aucune question au forum pour le moment.",
+    "received": "Réponses reçues",
+    "receivedHelp": "Ce que les avocats ont répondu à vos questions.",
+    "noReceived": "Aucune réponse reçue pour le moment.",
+    "toAnswerHelp": "Les questions sans réponse dans vos domaines.",
+    "inMyDomains": "Dans vos domaines",
+    "allDomains": "Tous les domaines",
+    "daysLeft": "Jours de vérification restants",
+    "seeAll": "Tout voir",
+    "previous": "Précédent",
+    "next": "Suivant",
+    "addedMonth": "+{{n}} ce mois-ci"
+  },
+  "privacy": {
+    "title": "Confidentialité et mentions légales",
+    "subtitle": "Ce que Qanoun-AI fait de vos informations, en mots simples. Page mise à jour le 28 décembre 2026.",
+    "more": "En savoir plus",
+    "link": "Confidentialité",
+    "signup": "Vos informations sont utilisées comme l'explique la page",
+    "contact": "Pour toute demande, écrivez à",
+    "noContact": "L'adresse de contact sera publiée ici avant l'ouverture du site au public.",
+    "openProfile": "Ouvrir mon profil",
+    "who": {
+      "title": "Qui gère ce site ?",
+      "items": [
+        "Qanoun-AI est un projet étudiant. Le site n'est pas encore ouvert au public."
+      ]
+    },
+    "account": {
+      "title": "Les informations de votre compte",
+      "items": [
+        "Votre nom, votre adresse e-mail et votre mot de passe. Le mot de passe est transformé de façon irréversible : personne ne peut le lire, même l'administrateur.",
+        "Pour un avocat : son numéro de barreau, sa section, son gouvernorat et le résultat de la vérification.",
+        "Une photo, si vous en ajoutez une. Celle d'un avocat est publique. Celle d'un citoyen est visible par lui et par l'administrateur seulement.",
+        "L'administrateur voit la liste des comptes, avec les noms et les adresses e-mail."
+      ]
+    },
+    "public": {
+      "title": "Ce que tout le monde peut voir",
+      "items": [
+        "Les questions et les réponses du forum, avec le nom de leur auteur. N'y écrivez rien que vous ne voulez pas rendre public.",
+        "Vos articles favoris et vos discussions avec le chat ne sont jamais publics."
+      ]
+    },
+    "chat": {
+      "title": "Vos questions au chat",
+      "items": [
+        "Vos discussions sont enregistrées dans votre navigateur, pas sur le serveur. Sur un ordinateur partagé, supprimez-les avant de partir.",
+        "Pour rédiger une réponse, la plateforme peut envoyer votre question et vos deux derniers échanges à un service d'IA de Google, situé hors de Tunisie. Google peut s'en servir pour améliorer ses produits.",
+        "Avant cet envoi, les adresses e-mail et les numéros à huit chiffres sont masqués. Les noms ne le sont pas : n'en écrivez pas.",
+        "Si vous cliquez sur « Réponse utile » ou « Réponse inutile », la question et la réponse sont enregistrées. L'administrateur les lit sans voir votre nom. Un second clic retire votre avis."
+      ]
+    },
+    "browser": {
+      "title": "Ce qui est gardé dans votre navigateur",
+      "items": [
+        "Votre connexion, la langue, le thème clair ou sombre et vos discussions avec le chat.",
+        "Aucun cookie publicitaire et aucun outil de suivi."
+      ]
+    },
+    "duration": {
+      "title": "Combien de temps ?",
+      "items": [
+        "Vos informations sont gardées tant que votre compte existe. Quand vous le supprimez, votre nom, votre adresse, votre photo, vos favoris, vos avis et votre abonnement sont effacés.",
+        "Vos messages au forum sont effacés aussi si vous le demandez à ce moment-là. Sinon, ils restent sous le nom « Compte supprimé ».",
+        "Votre adresse est retirée de la lettre d'information dès que vous vous désabonnez."
+      ]
+    },
+    "rights": {
+      "title": "Vos droits",
+      "items": [
+        "La loi organique n° 2004-63 du 27 juillet 2004 protège vos données personnelles. Elle vous permet de les consulter, de les faire corriger ou effacer, et de vous opposer à leur utilisation dans les cas qu'elle prévoit.",
+        "Dans votre profil, vous pouvez changer votre nom et votre photo, choisir les e-mails reçus et supprimer votre compte.",
+        "L'Instance nationale de protection des données personnelles (INPDP) veille au respect de cette loi."
+      ]
+    },
+    "value": {
+      "title": "Ce que valent les informations du site",
+      "items": [
+        "Qanoun-AI donne une information générale. Elle ne remplace pas l'avis d'un avocat.",
+        "Les réponses du chat sont écrites automatiquement et peuvent contenir des erreurs. Lisez toujours l'article cité.",
+        "Les textes de loi viennent d'éditions dont la date est affichée sur le site. Seul le texte publié au Journal officiel fait foi."
+      ]
+    }
+  }
+}

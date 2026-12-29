@@ -1,0 +1,5 @@
+# Facultatif : recherche par le sens (e5) et réponses rédigées (Qwen). Plusieurs Go à télécharger.
+-r requirements.txt
+sentence-transformers>=2.7
+llama-cpp-python>=0.2.75
+streamlit>=1.25

@@ -1,0 +1,4 @@
+# Outils de données (facultatifs) : import de PDF officiels, dossier du juriste
+pymupdf>=1.23
+fonttools>=4.40
+openpyxl>=3.1

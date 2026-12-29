@@ -1,0 +1,99 @@
+/*
+ * Tableaux de bord. Mise en page et couleurs reprises du modèle « Sedap » (Hummingbird UI / ThemeWagon),
+ * licence MIT : voir licences/sedap-MIT.txt. Les verts et les gris du texte sont plus foncés que dans le modèle,
+ * pour rester lisibles.
+ */
+@font-face {
+  font-family: 'Barlow';
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/barlow-latin-400-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Barlow';
+  font-weight: 500;
+  font-display: swap;
+  src: url('/fonts/barlow-latin-500-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Barlow';
+  font-weight: 600;
+  font-display: swap;
+  src: url('/fonts/barlow-latin-600-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Barlow';
+  font-weight: 700;
+  font-display: swap;
+  src: url('/fonts/barlow-latin-700-normal.woff2') format('woff2');
+}
+
+:root {
+  --board-page: #f3f2f7;
+  --board-card: #ffffff;
+  --board-ink: #464255;
+  --board-soft: #6d6a7c;
+  --board-line: #ebeaf1;
+  --board-green: #00b074;
+  --board-green-ink: #00744c;
+  --board-green-fill: #00845a;
+  --board-green-soft: #d9f3ea;
+  --board-blue: #2d9cdb;
+  --board-blue-ink: #1b6d9c;
+  --board-blue-soft: #dff0fa;
+  --board-red: #ff5b5b;
+  --board-red-ink: #c22f2f;
+  --board-red-soft: #ffe6e6;
+  --board-slate: #5e6c93;
+  --board-slate-ink: #4b5776;
+  --board-slate-soft: #e7e9ef;
+  --board-yellow: #f7c604;
+  --board-shadow: 0 4px 8px 0 rgb(0 0 0 / 0.04);
+}
+.dark {
+  --board-page: #0c0d0f;
+  --board-card: #17181b;
+  --board-ink: #ececf1;
+  --board-soft: #a9a8b5;
+  --board-line: #2a2b30;
+  --board-green: #12b981;
+  --board-green-ink: #5fdcae;
+  --board-green-soft: #10302a;
+  --board-blue: #3a9bd6;
+  --board-blue-ink: #8ecbef;
+  --board-blue-soft: #142b3a;
+  --board-red: #ee5d5d;
+  --board-red-ink: #ffa3a3;
+  --board-red-soft: #3a1b1d;
+  --board-slate: #8593bb;
+  --board-slate-ink: #b9c2de;
+  --board-slate-soft: #252a38;
+  --board-shadow: none;
+}
+
+/* À l'intérieur du tableau de bord : police du modèle, boutons verts, coins de 14 px. */
+.board {
+  --primary: 161 100% 26%;
+  --primary-foreground: 0 0% 100%;
+  --ring: 161 100% 34%;
+  --radius: 14px;
+  background-color: var(--board-page);
+  color: var(--board-ink);
+  font-size: 1rem;
+}
+.board,
+.board button,
+.board input,
+.board select,
+.board textarea {
+  font-family: 'Barlow', 'Noto Sans Arabic', 'Segoe UI', Tahoma, sans-serif;
+}
+.board h2 {
+  color: var(--board-ink);
+  font-size: 1.35rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+.board .scrollbar-none {
+  scrollbar-width: none;
+}

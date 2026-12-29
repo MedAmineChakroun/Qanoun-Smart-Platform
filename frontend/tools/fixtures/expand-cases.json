@@ -1,0 +1,386 @@
+[
+ {
+  "q": "الطلاق",
+  "terms": [
+   "divorce"
+  ],
+  "ignored": [],
+  "article": null,
+  "code": null
+ },
+ {
+  "q": "للطلاق",
+  "terms": [
+   "divorce"
+  ],
+  "ignored": [],
+  "article": null,
+  "code": null
+ },
+ {
+  "q": "ما هي شروط الطلاق؟",
+  "terms": [
+   "condition",
+   "clause",
+   "divorce"
+  ],
+  "ignored": [],
+  "article": null,
+  "code": null
+ },
+ {
+  "q": "هل يمكن فسخ عقد الشغل؟",
+  "terms": [
+   "résiliation",
+   "résolution",
+   "résili",
+   "contrat de travail"
+  ],
+  "ignored": [],
+  "article": null,
+  "code": null
+ },
+ {
+  "q": "عقود الشغل",
+  "terms": [
+   "contrat de travail"
+  ],
+  "ignored": [],
+  "article": null,
+  "code": null
+ },
+ {
+  "q": "والكراء",
+  "terms": [
+   "louage",
+   "bail",
+   "location"
+  ],
+  "ignored": [],
+  "article": null,
+  "code": null
+ },
+ {
+  "q": "بالعقد",
+  "terms": [
+   "contrat",
+   "convention"
+  ],
+  "ignored": [],
+  "article": null,
+  "code": null
+ },
+ {
+  "q": "محكمة الاستئناف",
+  "terms": [
+   "cour d'appel"
+  ],
+  "ignored": [],
+  "article": null,
+  "code": null
+ },
+ {
+  "q": "مدة الإشعار المسبق قبل الطرد",
+  "terms": [
+   "durée",
+   "délai",
+   "préavis",
+   "licenci"
+  ],
+  "ignored": [],
+  "article": null,
+  "code": null
+ },
+ {
+  "q": "حقوق الأجراء",
+  "terms": [
+   "droit",
+   "droits",
+   "salarié",
+   "travailleur"
+  ],
+  "ignored": [],
+  "article": null,
+  "code": null
+ },
+ {
+  "q": "الفصل 14 ثالثا من مجلة الشغل",
+  "terms": [],
+  "ignored": [],
+  "article": "14-ter",
+  "code": "code-du-travail"
+ },
+ {
+  "q": "الفصل ١٤",
+  "terms": [],
+  "ignored": [],
+  "article": "14",
+  "code": null
+ },
+ {
+  "q": "مادة 6 مكرر",
+  "terms": [],
+  "ignored": [],
+  "article": "6-bis",
+  "code": null
+ },
+ {
+  "q": "article 14 ter",
+  "terms": [],
+  "ignored": [],
+  "article": "14-ter",
+  "code": null
+ },
+ {
+  "q": "14-ter",
+  "terms": [],
+  "ignored": [],
+  "article": "14-ter",
+  "code": null
+ },
+ {
+  "q": "مجلة الأحوال الشخصية الحضانة",
+  "terms": [
+   "garde"
+  ],
+  "ignored": [],
+  "article": null,
+  "code": "code-du-statut-personnel"
+ },
+ {
+  "q": "نفقة الزوجة بعد الطلاق",
+  "terms": [
+   "pension",
+   "entretien",
+   "obligation alimentaire",
+   "épouse",
+   "femme",
+   "conjoint",
+   "divorce"
+  ],
+  "ignored": [],
+  "article": null,
+  "code": null
+ },
+ {
+  "q": "كيف أرفع دعوى استعجالية",
+  "terms": [
+   "action",
+   "demande",
+   "instance",
+   "référé",
+   "urgence"
+  ],
+  "ignored": [
+   "أرفع"
+  ],
+  "article": null,
+  "code": null
+ },
+ {
+  "q": "الشيك بدون رصيد",
+  "terms": [
+   "chèque",
+   "provision"
+  ],
+  "ignored": [],
+  "article": null,
+  "code": null
+ },
+ {
+  "q": "شركة ذات مسؤولية محدودة",
+  "terms": [
+   "responsabilité limitée"
+  ],
+  "ignored": [],
+  "article": null,
+  "code": null
+ },
+ {
+  "q": "تقادم الدعوى العمومية",
+  "terms": [
+   "prescription",
+   "action publique"
+  ],
+  "ignored": [],
+  "article": null,
+  "code": null
+ },
+ {
+  "q": "الإيقاف التحفظي",
+  "terms": [
+   "détention",
+   "mandat de dépôt"
+  ],
+  "ignored": [],
+  "article": null,
+  "code": null
+ },
+ {
+  "q": "garde des enfants",
+  "terms": [],
+  "ignored": [],
+  "article": null,
+  "code": null
+ },
+ {
+  "q": "طلاق divorce",
+  "terms": [
+   "divorce"
+  ],
+  "ignored": [],
+  "article": null,
+  "code": null
+ },
+ {
+  "q": "الكفالة والرهن",
+  "terms": [
+   "cautionnement",
+   "caution",
+   "gage",
+   "nantissement",
+   "hypothèque"
+  ],
+  "ignored": [],
+  "article": null,
+  "code": null
+ },
+ {
+  "q": "السرقة",
+  "terms": [
+   "vol",
+   "voleur"
+  ],
+  "ignored": [],
+  "article": null,
+  "code": null
+ },
+ {
+  "q": "ضمان العيوب الخفية",
+  "terms": [
+   "garantie",
+   "garant",
+   "vice",
+   "défaut",
+   "caché"
+  ],
+  "ignored": [],
+  "article": null,
+  "code": null
+ },
+ {
+  "q": "ماهي حقوق المرأة؟",
+  "terms": [
+   "droit",
+   "droits",
+   "femme"
+  ],
+  "ignored": [],
+  "article": null,
+  "code": null
+ },
+ {
+  "q": "اليمين الحاسمة",
+  "terms": [
+   "serment",
+   "décisoire"
+  ],
+  "ignored": [],
+  "article": null,
+  "code": null
+ },
+ {
+  "q": "إرث الأبناء",
+  "terms": [
+   "succession",
+   "héritage",
+   "enfant"
+  ],
+  "ignored": [],
+  "article": null,
+  "code": null
+ },
+ {
+  "q": "عقوبة التدليس",
+  "terms": [
+   "peine",
+   "dol"
+  ],
+  "ignored": [],
+  "article": null,
+  "code": null
+ },
+ {
+  "q": "code du travail préavis",
+  "terms": [],
+  "ignored": [],
+  "article": null,
+  "code": "code-du-travail"
+ },
+ {
+  "q": "ما هو الفصل 6 من مجلة الالتزامات والعقود؟",
+  "terms": [],
+  "ignored": [],
+  "article": "6",
+  "code": "code-des-obligations-et-des-contrats"
+ },
+ {
+  "q": "ما هي عقوبة السرقة في تونس؟",
+  "terms": [
+   "peine",
+   "vol",
+   "voleur"
+  ],
+  "ignored": [],
+  "article": null,
+  "code": null
+ },
+ {
+  "q": "رأس مال الشركة خفية الاسم",
+  "terms": [
+   "capital",
+   "société anonyme",
+   "anonyme"
+  ],
+  "ignored": [],
+  "article": null,
+  "code": null
+ },
+ {
+  "q": "الفصل 258 من المجلة الجزائية",
+  "terms": [],
+  "ignored": [],
+  "article": "258",
+  "code": "code-penal"
+ },
+ {
+  "q": "الفصل 13 مكرر من مجلة الشركات التجارية",
+  "terms": [],
+  "ignored": [],
+  "article": "13-bis",
+  "code": "code-des-societes-commerciales"
+ },
+ {
+  "q": "جريمة التحيل",
+  "terms": [
+   "infraction",
+   "escroquerie",
+   "fraude",
+   "escroc"
+  ],
+  "ignored": [],
+  "article": null,
+  "code": null
+ },
+ {
+  "q": "حل الشركة وتصفيتها",
+  "terms": [
+   "dissolution",
+   "liquidation",
+   "liquidateur"
+  ],
+  "ignored": [],
+  "article": null,
+  "code": null
+ }
+]

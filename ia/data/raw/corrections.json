@@ -1,0 +1,77 @@
+[
+ {
+  "id": "CCOM-465",
+  "statut": "abrogé",
+  "motif": "L'édition arabe officielle du Code de commerce (IORT, mise à jour du 21 mars 2019) indique : « ألغي بالقانون عدد 71 لسنة 2016 المؤرخ في 30 سبتمبر 2016 ». Le jeu de données français le notait « en vigueur » sans texte d'article. À confirmer au JORT n° 82 du 7 octobre 2016 : WIPO Lex cite l'article 456, l'édition arabe l'article 465."
+ },
+ {
+  "id": "CT-335",
+  "statut": "abrogé",
+  "motif": "Le texte français du jeu de données se réduit à : « Modifié par la loi n° 96-62 du 15 juillet 1996 et abrogé par la loi n° 2017-54 du 24 juillet 2017 »."
+ },
+ {
+  "id": "CPP-350-bis",
+  "fr_incomplet": true,
+  "motif": "Texte français tronqué à l'extraction : s'arrête au milieu d'une phrase. Le texte arabe officiel est complet. À réparer en important le PDF français (outils/importer_code.py)."
+ },
+ {
+  "id": "CPP-163",
+  "fr_incomplet": true,
+  "motif": "Texte français tronqué à l'extraction : il manque le 2e alinéa (règle de majorité). Le texte arabe officiel est complet. À réparer en important le PDF français (outils/importer_code.py)."
+ },
+ {
+  "id": "CCOM-727",
+  "fr_incomplet": true,
+  "motif": "Texte français tronqué à l'extraction : il manque le 2e alinéa (transfert du crédit). Le texte arabe officiel est complet. À réparer en important le PDF français (outils/importer_code.py)."
+ },
+ {
+  "id": "CCOM-728",
+  "fr_incomplet": true,
+  "motif": "Texte français tronqué à l'extraction : il manque le dernier alinéa. Le texte arabe officiel est complet. À réparer en important le PDF français (outils/importer_code.py)."
+ },
+ {
+  "id": "CPCC-358",
+  "fr_incomplet": true,
+  "motif": "Texte français tronqué à l'extraction : s'arrête au milieu d'une phrase. Le texte arabe officiel est complet. À réparer en important le PDF français (outils/importer_code.py)."
+ },
+ {
+  "id": "CPCC-238",
+  "fr_incomplet": true,
+  "motif": "Texte français tronqué à l'extraction : il manque le dernier alinéa (pluralité de défendeurs). Le texte arabe officiel est complet. À réparer en important le PDF français (outils/importer_code.py)."
+ },
+ {
+  "id": "COC-338",
+  "fr_incomplet": true,
+  "motif": "Texte français incomplet : il manque le 2e alinéa (effet de la confirmation). Le texte arabe officiel contient une partie de plus. À réparer en important le PDF français du code (outils/importer_code.py)."
+ },
+ {
+  "id": "COC-439",
+  "fr_incomplet": true,
+  "motif": "Texte français incomplet : il manque le 4e cas (jugement définitif contraire à l’aveu). Le texte arabe officiel contient une partie de plus. À réparer en important le PDF français du code (outils/importer_code.py)."
+ },
+ {
+  "id": "COC-1156",
+  "fr_incomplet": true,
+  "motif": "Texte français incomplet : il manque les exceptions (l’autre partie connaissait la situation). Le texte arabe officiel contient une partie de plus. À réparer en important le PDF français du code (outils/importer_code.py)."
+ },
+ {
+  "id": "COC-1330",
+  "fr_incomplet": true,
+  "motif": "Texte français incomplet : s’arrête au milieu d’une phrase. Le texte arabe officiel contient une partie de plus. À réparer en important le PDF français du code (outils/importer_code.py)."
+ },
+ {
+  "id": "CPCC-29",
+  "fr_incomplet": true,
+  "motif": "Texte français incomplet : il manque la règle sur la majoration volontaire de la demande. Le texte arabe officiel contient une partie de plus. À réparer en important le PDF français du code (outils/importer_code.py)."
+ },
+ {
+  "id": "COC-7",
+  "ar_perime": true,
+  "motif": "Le PDF arabe (2010) fixe la majorité à 20 ans. La loi n° 2010-39 du 26 juillet 2010 l’a fixée à 18 ans : seul le texte français, à jour, est affiché."
+ },
+ {
+  "id": "CP-211",
+  "fr_perime": true,
+  "motif": "Les deux éditions officielles se contredisent pour le même texte de loi (n° 89-23) : 2 ans de prison en français, 10 ans en arabe. Seul le texte arabe est affiché. À confirmer par un juriste."
+ }
+]
